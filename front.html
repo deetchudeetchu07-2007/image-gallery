@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Photo Gallery</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="front.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                <i class="fa-solid fa-camera-retro"></i>
+                <span>Photo Gallery</span>
+            </div>
+
+            <ul>
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#">Gallery</a></li>
+
+                <li><a href="#">Categories</a></li>
+
+                <li><a href="#">About</a></li>
+
+                <li><a href="#">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <h1>
+
+            Explore The
+
+            <span>World</span>
+
+        </h1>
+
+        <p>
+
+            Discover beautiful moments captured around the world.
+
+        </p>
+
+    </section>
+
+    <!-- ================= FILTER BUTTONS ================= -->
+
+    <section class="filter-buttons">
+
+        <button class="active" onclick="filterGallery('all')">
+
+            <i class="fa-solid fa-border-all"></i>
+
+            All
+
+        </button>
+
+        <button onclick="filterGallery('nature')">
+
+            <i class="fa-solid fa-leaf"></i>
+
+            Nature
+
+        </button>
+
+        <button onclick="filterGallery('animals')">
+
+            <i class="fa-solid fa-paw"></i>
+
+            Animals
+
+        </button>
+
+        <button onclick="filterGallery('city')">
+
+            <i class="fa-solid fa-city"></i>
+
+            Cities
+
+        </button>
+
+        <button onclick="filterGallery('travel')">
+
+            <i class="fa-solid fa-plane"></i>
+
+            Travel
+
+        </button>
+
+        <button onclick="filterGallery('food')">
+
+            <i class="fa-solid fa-utensils"></i>
+
+            Food
+
+        </button>
+
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+
+    <section class="gallery">
+
+        <!-- Nature -->
+
+        <div class="card nature">
+
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800"
+                alt="Nature">
+
+            <span class="tag nature-tag">Nature</span>
+
+            <div class="overlay">
+
+                <button onclick="openLightbox(0)">
+
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Animals -->
+
+        <div class="card animals">
+
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=800"
+                alt="Dog">
+
+            <span class="tag animal-tag">Animals</span>
+
+            <div class="overlay">
+
+                <button onclick="openLightbox(1)">
+
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- City -->
+
+        <div class="card city">
+
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800"
+                alt="City">
+
+            <span class="tag city-tag">Cities</span>
+
+            <div class="overlay">
+
+                <button onclick="openLightbox(2)">
+
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Travel -->
+
+        <div class="card travel">
+
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+                alt="Travel">
+
+            <span class="tag travel-tag">Travel</span>
+
+            <div class="overlay">
+
+                <button onclick="openLightbox(3)">
+
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Food -->
+
+        <div class="card food">
+
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800"
+                alt="Food">
+
+            <span class="tag food-tag">Food</span>
+
+            <div class="overlay">
+
+                <button onclick="openLightbox(4)">
+
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Waterfall -->
+
+        <div class="card nature">
+
+            <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800"
+                alt="Waterfall">
+
+            <span class="tag nature-tag">Nature</span>
+
+            <div class="overlay">
+
+                <button onclick="openLightbox(5)">
+
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Bird -->
+
+        <div class="card animals">
+
+            <img src="https://images.unsplash.com/photo-1444464666168-49d633b86797?w=800"
+                alt="Bird">
+
+            <span class="tag animal-tag">Animals</span>
+
+            <div class="overlay">
+
+                <button onclick="openLightbox(6)">
+
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Bridge -->
+
+        <div class="card city">
+
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800"
+                alt="Bridge">
+
+            <span class="tag city-tag">Cities</span>
+
+            <div class="overlay">
+
+                <button onclick="openLightbox(7)">
+
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= LIGHTBOX ================= -->
+
+    <div class="lightbox" id="lightbox">
+
+        <span class="close" onclick="closeLightbox()">&times;</span>
+
+        <button class="prev" onclick="changeSlide(-1)">
+            ❮
+        </button>
+
+        <img id="lightbox-image">
+
+        <button class="next" onclick="changeSlide(1)">
+            ❯
+        </button>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-box">
+
+            <i class="fa-solid fa-camera"></i>
+
+            <p>Every picture tells a beautiful story.</p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <i class="fa-regular fa-heart"></i>
+
+            <p>Collect moments, not things.</p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <i class="fa-regular fa-star"></i>
+
+            <p>Photography is the beauty of life.</p>
+
+        </div>
+
+    </footer>
+
+    <div class="copyright">
+
+        © 2026 Photo Gallery | Designed with HTML CSS JavaScript
+
+    </div>
+
+    <script src="front.js"></script>
+
+</body>
+
+</html>
